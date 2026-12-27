@@ -18,9 +18,8 @@
       </ul>
 
       <div class="flex items-center gap-2">
-        <a href="{{ site.appUrl }}" class="btn hidden px-4 text-ink-soft hover:text-brand-700 sm:inline-flex">Log in</a>
-        <a href="{{ site.signupUrl }}" class="btn btn-primary hidden sm:inline-flex">
-          Get started <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <a href="{{ root }}#download" class="btn btn-primary hidden sm:inline-flex">
+          Download app <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>
         </a>
         <button type="button" class="grid size-10 place-items-center rounded-full text-ink ring-1 ring-line transition hover:bg-brand-50 lg:hidden [&_svg]:size-5" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
           <span data-icon-open>{{{ icons.menu }}}</span>
@@ -40,9 +39,8 @@
         <li><a class="block rounded-2xl px-4 py-3 hover:bg-brand-50 hover:text-brand-700" href="{{ root }}#faq">FAQ</a></li>
         <li><a class="block rounded-2xl px-4 py-3 hover:bg-brand-50 hover:text-brand-700" href="{{ root }}#contact">Contact</a></li>
       </ul>
-      <div class="mt-2 grid grid-cols-2 gap-2 border-t border-line pt-3">
-        <a href="{{ site.appUrl }}" class="btn btn-light">Log in</a>
-        <a href="{{ site.signupUrl }}" class="btn btn-primary">Get started</a>
+      <div class="mt-2 border-t border-line pt-3">
+        <a href="{{ root }}#download" class="btn btn-primary w-full">Download the app <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg></a>
       </div>
     </div>
   </div>

@@ -12,11 +12,9 @@ export const site = {
   tagline: 'VTU & Data Services',
 
   /** Absolute production URL (no trailing slash). Used for canonical/OG tags and the sitemap. */
-  url: 'https://megaplus.com.ng',
+  url: 'https://amaar305.github.io/megaplus-landing',
 
-  /** Where "Login" / "Get started" buttons point. */
-  appUrl: '#download',
-  signupUrl: '#download',
+  /** App store links used by the download section. Every "Download" / "Get started" button scrolls there. */
   androidUrl: '#',
   iosUrl: '#',
 
@@ -25,10 +23,10 @@ export const site = {
 
   contact: {
     email: 'support@megaplus.com.ng',
-    phone: '+234 800 000 0000',
+    phone: '+234 706 710 4718',
     /** Digits only, international format, used for wa.me links. */
-    whatsapp: '2348000000000',
-    address: 'Lagos, Nigeria',
+    whatsapp: '2347067104718',
+    address: 'Rijiyar Zaki, Kano State, Nigeria',
     hours: 'Support available 24/7',
     /**
      * Optional form backend (e.g. https://formspree.io/f/xxxx). GitHub Pages has no server,

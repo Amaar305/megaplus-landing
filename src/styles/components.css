@@ -29,6 +29,7 @@
   }
   .btn svg { @apply size-4 transition-transform duration-200; }
   .btn:hover svg.arrow { transform: translateX(3px); }
+  .btn:hover svg.arrow-down { transform: translateY(2px); }
   .btn-primary {
     @apply bg-brand-600 text-white shadow-glow hover:-translate-y-0.5 hover:bg-brand-700;
   }

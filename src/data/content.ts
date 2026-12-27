@@ -58,7 +58,7 @@ export const fundingPoints = [
 ];
 
 export const steps = [
-  { title: 'Create your account', text: 'Sign up with your email and phone number in under a minute.', icon: icons.user },
+  { title: 'Download the app', text: 'Get MegaPlus on Google Play or the App Store and sign up in under a minute.', icon: icons.airtime },
   { title: 'Fund your wallet', text: 'Transfer to your dedicated account number or pay with your card.', icon: icons.wallet },
   { title: 'Buy & get it instantly', text: 'Choose data, airtime or a bill — delivery happens in seconds.', icon: icons.bolt },
 ];
@@ -114,7 +114,7 @@ export const pricing = [
 ];
 
 export const features = [
-  { title: 'Auto-renewal', text: 'Schedule daily, weekly or monthly top-ups so your data and airtime never run out.', icon: icons.repeat },
+  { title: 'Instant delivery', text: 'Most purchases land in about 3 seconds, any time of day or night.', icon: icons.bolt },
   { title: 'Bank-grade security', text: 'Transaction PIN, OTP verification and encrypted connections protect every naira.', icon: icons.lock },
   { title: 'Instant receipts', text: 'Every purchase comes with a clear receipt and a searchable history.', icon: icons.receipt },
   { title: 'Cashback & referrals', text: 'Earn cashback on eligible purchases and bonuses when friends join.', icon: icons.gift },
@@ -135,7 +135,7 @@ export const testimonials = [
     name: 'Tunde A.', role: 'Small business owner', initials: 'TA',
   },
   {
-    quote: 'I pay for light, DStv and my children’s data from one place. Auto-renewal means I don’t have to remember anything.',
+    quote: 'I pay for light, DStv and my children’s data from one place. Everything just works, and the receipts make it easy to keep track.',
     name: 'Halima B.', role: 'Civil servant', initials: 'HB',
   },
 ];
