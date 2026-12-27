@@ -1,0 +1,23 @@
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="relative bg-white py-24 sm:py-28">
+  <div class="container-x">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="eyebrow reveal"><span class="eyebrow-dot"></span> Testimonials</p>
+      <h2 class="section-title reveal mt-5" style="--d:1">Loved by people who <span class="text-gradient">stay connected.</span></h2>
+    </div>
+    <div class="mt-16 grid gap-5 md:grid-cols-3">
+      <!-- @each testimonials as t -->
+      <figure class="reveal card flex flex-col p-7" style="--d:{{ index }}">
+        <div class="flex gap-0.5 text-[#F5B400] [&>svg]:size-4" role="img" aria-label="5 out of 5 stars">
+          <!-- @include ui/star --><!-- @include ui/star --><!-- @include ui/star --><!-- @include ui/star --><!-- @include ui/star -->
+        </div>
+        <blockquote class="mt-5 flex-1 text-[15px] leading-relaxed text-ink-soft">&ldquo;{{ t.quote }}&rdquo;</blockquote>
+        <figcaption class="mt-7 flex items-center gap-3 border-t border-line pt-5">
+          <span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-brand-600 to-aqua-400 font-display text-sm font-semibold text-white">{{ t.initials }}</span>
+          <div><p class="font-display text-sm font-semibold">{{ t.name }}</p><p class="text-xs text-muted">{{ t.role }}</p></div>
+        </figcaption>
+      </figure>
+      <!-- @endeach -->
+    </div>
+  </div>
+</section>

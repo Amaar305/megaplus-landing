@@ -1,0 +1,22 @@
+/* Long-form typography for the Privacy / Terms / Refund pages. */
+@layer components {
+  .legal-prose { @apply text-[15px] leading-7 text-ink-soft; }
+  .legal-prose > section { @apply scroll-mt-28 border-t border-line pt-10 first:border-0 first:pt-0; }
+  .legal-prose > section + section { @apply mt-10; }
+  .legal-prose h2 { @apply mb-4 flex items-baseline gap-3 font-display text-xl font-semibold text-ink sm:text-2xl; }
+  .legal-prose h2 .num { @apply font-display text-sm font-semibold text-brand-600 tabular-nums; }
+  .legal-prose h3 { @apply mt-6 mb-2 font-display text-base font-semibold text-ink; }
+  .legal-prose p { @apply my-3; }
+  .legal-prose ul { @apply my-3 space-y-2; }
+  .legal-prose li { @apply relative pl-6; }
+  .legal-prose li::before {
+    content: "";
+    @apply absolute top-[0.7em] left-1 size-1.5 rounded-full bg-brand-500;
+  }
+  .legal-prose strong { @apply font-semibold text-ink; }
+  .legal-prose a { @apply font-medium text-brand-700 underline decoration-brand-200 underline-offset-2 hover:decoration-brand-600; }
+  .legal-prose .caps { @apply text-[13px] tracking-wide; }
+
+  .toc-link { @apply block rounded-lg px-3 py-1.5 text-sm text-muted transition hover:bg-brand-50 hover:text-brand-700; }
+  .toc-link[aria-current="true"] { @apply bg-brand-50 font-medium text-brand-700; }
+}

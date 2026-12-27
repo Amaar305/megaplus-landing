@@ -1,0 +1,10 @@
+/* MegaPlus — stylesheet entry. Tailwind v4 (CSS-first config). */
+@import "tailwindcss";
+@import "./theme.css";
+@import "./base.css";
+@import "./components.css";
+@import "./animations.css";
+@import "./legal.css";
+
+@source "../partials";
+@source "../data";

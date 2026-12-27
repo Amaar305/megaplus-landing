@@ -1,0 +1,147 @@
+/* Reusable component classes. Layout lives in the partials as Tailwind utilities. */
+
+@utility container-x {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+@utility text-gradient {
+  background: linear-gradient(100deg, var(--color-brand-600) 10%, var(--color-aqua-400) 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility bg-brand-gradient {
+  background: linear-gradient(135deg, var(--color-brand-700) 0%, var(--color-brand-600) 45%, var(--color-aqua-400) 100%);
+}
+
+/* Logo-inspired skewed tile: skew the shell, un-skew the content. */
+@utility tile {
+  transform: skewX(-12deg);
+  border-radius: 0.85rem 0.45rem 0.95rem 0.45rem;
+  & > * { transform: skewX(12deg); }
+}
+
+@layer components {
+  /* ── Buttons ─────────────────────────────────────────── */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 font-display text-sm font-semibold whitespace-nowrap transition duration-200 select-none;
+  }
+  .btn svg { @apply size-4 transition-transform duration-200; }
+  .btn:hover svg.arrow { transform: translateX(3px); }
+  .btn-primary {
+    @apply bg-brand-600 text-white shadow-glow hover:-translate-y-0.5 hover:bg-brand-700;
+  }
+  .btn-light {
+    @apply bg-white text-ink ring-1 ring-line hover:-translate-y-0.5 hover:ring-brand-200 hover:text-brand-700;
+  }
+  .btn-ghost-dark {
+    @apply bg-white/10 text-white ring-1 ring-white/20 backdrop-blur hover:bg-white/15;
+  }
+  .btn-lg { @apply px-7 py-4 text-[15px]; }
+
+  /* ── Section heading kit ────────────────────────────── */
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full bg-brand-50 px-3 py-1.5 font-display text-xs font-semibold tracking-wide text-brand-700 ring-1 ring-brand-100;
+  }
+  .eyebrow-dark {
+    @apply inline-flex items-center gap-2 rounded-full bg-white/8 px-3 py-1.5 font-display text-xs font-semibold tracking-wide text-aqua-300 ring-1 ring-white/15;
+  }
+  .eyebrow-dot {
+    @apply relative inline-flex size-1.5 rounded-full bg-current;
+  }
+  .section-title {
+    @apply font-display text-3xl font-semibold leading-[1.12] tracking-tight text-balance sm:text-4xl lg:text-[2.75rem];
+  }
+  .section-lead {
+    @apply text-base leading-relaxed text-muted text-pretty sm:text-lg;
+  }
+
+  /* ── Surfaces ───────────────────────────────────────── */
+  .card {
+    @apply rounded-3xl bg-white ring-1 ring-line shadow-soft;
+  }
+  .icon-tile {
+    @apply grid size-12 shrink-0 place-items-center rounded-2xl bg-brand-50 text-brand-600 ring-1 ring-brand-100;
+  }
+  .icon-tile svg { @apply size-6; }
+
+  /* Background decorations */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgb(37 96 233 / 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(37 96 233 / 0.07) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
+  }
+  .bg-grid-dark {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 25%, transparent 80%);
+  }
+  .glow {
+    @apply pointer-events-none absolute rounded-full blur-3xl;
+  }
+
+  /* ── Navigation ─────────────────────────────────────── */
+  .site-header[data-scrolled="true"] .nav-shell {
+    @apply bg-white/80 shadow-soft ring-line backdrop-blur-xl;
+  }
+  .nav-link {
+    @apply relative rounded-full px-3.5 py-2 text-sm font-medium text-ink-soft transition hover:text-brand-700;
+  }
+  .nav-link[aria-current="true"] { @apply text-brand-700; }
+  .nav-link[aria-current="true"]::after {
+    content: "";
+    @apply absolute inset-x-3.5 -bottom-0.5 h-0.5 rounded-full bg-brand-600;
+  }
+
+  /* ── Marquee ────────────────────────────────────────── */
+  .marquee {
+    mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+  }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+
+  /* ── FAQ ────────────────────────────────────────────── */
+  .faq-item[open] .faq-icon { @apply rotate-45 bg-brand-600 text-white ring-brand-600; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-body { @apply grid transition-[grid-template-rows] duration-300 ease-out; grid-template-rows: 0fr; }
+  .faq-item[data-expanded="true"] .faq-body { grid-template-rows: 1fr; }
+
+  /* ── Pricing tabs ───────────────────────────────────── */
+  .price-tab {
+    @apply flex items-center gap-2 rounded-full px-4 py-2 font-display text-sm font-semibold text-ink-soft transition hover:text-ink;
+  }
+  .price-tab[aria-selected="true"] { @apply bg-white text-ink shadow-soft ring-1 ring-line; }
+
+  /* ── Forms ──────────────────────────────────────────── */
+  .field {
+    @apply w-full rounded-2xl border-0 bg-canvas px-4 py-3.5 text-sm text-ink ring-1 ring-line transition placeholder:text-muted/70 focus:bg-white focus:ring-2 focus:ring-brand-600 focus:outline-none;
+  }
+  .field-label { @apply mb-1.5 block text-xs font-semibold text-ink-soft; }
+
+  /* ── Scroll reveal ──────────────────────────────────── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: calc(var(--d, 0) * 90ms);
+  }
+  .reveal.is-visible { opacity: 1; transform: none; }
+  .no-js .reveal { opacity: 1; transform: none; }
+
+  /* ── Phone mockup ───────────────────────────────────── */
+  .phone {
+    @apply relative mx-auto w-[290px] rounded-[2.75rem] bg-night p-2.5 shadow-[0_40px_80px_-20px_rgb(7_13_36/0.45)] ring-1 ring-white/10 sm:w-[310px];
+  }
+  .phone-screen {
+    @apply relative overflow-hidden rounded-[2.2rem] bg-canvas;
+  }
+}
+
+/* Logo wordmark tones */
+.logo-mega-dark { color: var(--color-ink); }
+.logo-mega-light { color: #fff; }
+.logo-plus-light { color: var(--color-aqua-400); }

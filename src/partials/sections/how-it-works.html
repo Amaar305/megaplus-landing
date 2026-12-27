@@ -1,0 +1,31 @@
+<!-- HOW IT WORKS -->
+<section id="how-it-works" class="relative bg-canvas py-24 sm:py-28">
+  <div class="container-x">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="eyebrow reveal"><span class="eyebrow-dot"></span> How it works</p>
+      <h2 class="section-title reveal mt-5" style="--d:1">Up and running in <span class="text-gradient">three simple steps.</span></h2>
+    </div>
+
+    <ol class="relative mt-16 grid gap-6 md:grid-cols-3">
+      <div class="absolute top-[3.25rem] right-[16%] left-[16%] hidden h-px bg-gradient-to-r from-brand-200 via-brand-400 to-aqua-300 md:block" aria-hidden="true"></div>
+      <!-- @each steps as s -->
+      <li class="reveal relative text-center" style="--d:{{ index }}">
+        <div class="relative mx-auto grid size-[6.5rem] place-items-center">
+          <span class="tile absolute inset-2 bg-white shadow-lift ring-1 ring-line"><span></span></span>
+          <span class="relative text-brand-600 [&>svg]:size-8">{{{ s.icon }}}</span>
+          <span class="absolute -top-1 -right-1 grid size-8 place-items-center rounded-full bg-brand-600 font-display text-xs font-semibold text-white ring-4 ring-canvas">{{ number }}</span>
+        </div>
+        <h3 class="mt-7 font-display text-lg font-semibold">{{ s.title }}</h3>
+        <p class="mx-auto mt-2 max-w-xs text-[15px] leading-relaxed text-muted">{{ s.text }}</p>
+      </li>
+      <!-- @endeach -->
+    </ol>
+
+    <div class="reveal mt-14 text-center">
+      <a href="{{ site.signupUrl }}" class="btn btn-primary btn-lg">
+        Get started — it’s free
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>

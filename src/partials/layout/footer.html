@@ -1,0 +1,86 @@
+<!-- Site footer -->
+<footer class="relative overflow-hidden bg-night text-white/70">
+  <div class="bg-grid-dark absolute inset-0 opacity-60" aria-hidden="true"></div>
+  <div class="glow -top-40 left-1/2 size-[520px] -translate-x-1/2 bg-brand-600/20" aria-hidden="true"></div>
+
+  <div class="container-x relative pt-16 pb-10 sm:pt-20">
+    <div class="grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <a href="{{ root }}" aria-label="{{ site.name }} home" class="inline-block">
+          <!-- @include ui/logo { "id": "mp-foot", "tone": "light" } -->
+        </a>
+        <p class="mt-5 max-w-sm text-sm leading-relaxed">
+          Cheap data, instant airtime and bill payments for everyone in Nigeria — powered by a secure wallet you can fund 24/7.
+        </p>
+        <div class="mt-6 flex gap-2.5 [&_svg]:size-[18px]">
+          <!-- @if site.social.x -->
+          <a href="{{ site.social.x }}" class="grid size-10 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-brand-600 hover:text-white" aria-label="X (Twitter)" target="_blank" rel="noopener">{{{ icons.x }}}</a>
+          <!-- @endif -->
+          <!-- @if site.social.instagram -->
+          <a href="{{ site.social.instagram }}" class="grid size-10 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-brand-600 hover:text-white" aria-label="Instagram" target="_blank" rel="noopener">{{{ icons.instagram }}}</a>
+          <!-- @endif -->
+          <!-- @if site.social.facebook -->
+          <a href="{{ site.social.facebook }}" class="grid size-10 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-brand-600 hover:text-white" aria-label="Facebook" target="_blank" rel="noopener">{{{ icons.facebook }}}</a>
+          <!-- @endif -->
+          <!-- @if site.social.tiktok -->
+          <a href="{{ site.social.tiktok }}" class="grid size-10 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-brand-600 hover:text-white" aria-label="TikTok" target="_blank" rel="noopener">{{{ icons.tiktok }}}</a>
+          <!-- @endif -->
+          <a href="https://wa.me/{{ site.contact.whatsapp }}" class="grid size-10 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-brand-600 hover:text-white" aria-label="WhatsApp" target="_blank" rel="noopener">{{{ icons.whatsapp }}}</a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-8">
+        <div>
+          <h3 class="font-display text-sm font-semibold text-white">Services</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a class="transition hover:text-white" href="{{ root }}#services">Data bundles</a></li>
+            <li><a class="transition hover:text-white" href="{{ root }}#services">Airtime top-up</a></li>
+            <li><a class="transition hover:text-white" href="{{ root }}#services">Electricity bills</a></li>
+            <li><a class="transition hover:text-white" href="{{ root }}#services">Cable TV</a></li>
+            <li><a class="transition hover:text-white" href="{{ root }}#services">Exam pins</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-display text-sm font-semibold text-white">Company</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a class="transition hover:text-white" href="{{ root }}#funding">Wallet funding</a></li>
+            <li><a class="transition hover:text-white" href="{{ root }}#how-it-works">How it works</a></li>
+            <li><a class="transition hover:text-white" href="{{ root }}#faq">FAQ</a></li>
+            <li><a class="transition hover:text-white" href="{{ root }}#contact">Contact us</a></li>
+          </ul>
+        </div>
+        <div class="col-span-2 sm:col-span-1">
+          <h3 class="font-display text-sm font-semibold text-white">Legal</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a class="transition hover:text-white" href="{{ root }}privacy/">Privacy Policy</a></li>
+            <li><a class="transition hover:text-white" href="{{ root }}terms/">Terms of Service</a></li>
+            <li><a class="transition hover:text-white" href="{{ root }}refund/">Refund Policy</a></li>
+          </ul>
+          <h3 class="mt-8 font-display text-sm font-semibold text-white">Get in touch</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a class="transition hover:text-white" href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+            <li><a class="transition hover:text-white" href="tel:{{ site.contact.phone }}">{{ site.contact.phone }}</a></li>
+            <li>{{ site.contact.address }}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-14 border-t border-white/10 pt-8">
+      <p class="max-w-4xl text-xs leading-relaxed text-white/45">
+        {{ site.legalName }} is a technology platform that provides access to telecommunication and utility payment services.
+        {{ site.name }} is not a bank. Wallet funding and payment processing are provided by CBN-licensed partners.
+        Network and biller names are trademarks of their respective owners.
+      </p>
+      <div class="mt-6 flex flex-col gap-3 text-xs text-white/55 sm:flex-row sm:items-center sm:justify-between">
+        <p>
+          &copy; <span data-year>{{ year }}</span> {{ site.legalName }}. All rights reserved.
+          <!-- @if site.rcNumber --><span class="ml-1">RC {{ site.rcNumber }}</span><!-- @endif -->
+        </p>
+        <p class="flex items-center gap-2 [&>svg]:size-4 [&>svg]:text-aqua-400">
+          {{{ icons.lock }}} Payments secured by licensed partners
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,28 @@
+<!-- FAQ -->
+<section id="faq" class="relative bg-canvas py-24 sm:py-28">
+  <div class="container-x grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+    <div>
+      <p class="eyebrow reveal"><span class="eyebrow-dot"></span> FAQ</p>
+      <h2 class="section-title reveal mt-5" style="--d:1">Questions? <span class="text-gradient">We&rsquo;ve got answers.</span></h2>
+      <p class="section-lead reveal mt-5" style="--d:2">Can&rsquo;t find what you&rsquo;re looking for? Our support team is one message away.</p>
+      <div class="reveal mt-8 flex flex-wrap gap-3" style="--d:3">
+        <a href="https://wa.me/{{ site.contact.whatsapp }}" target="_blank" rel="noopener" class="btn btn-primary [&>svg]:size-4">{{{ icons.whatsapp }}} Chat on WhatsApp</a>
+        <a href="#contact" class="btn btn-light">Contact us</a>
+      </div>
+    </div>
+
+    <div class="reveal space-y-3" style="--d:1">
+      <!-- @each faqs as q -->
+      <details class="faq-item card overflow-hidden" data-faq>
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 font-display text-base font-semibold text-ink sm:text-[17px]">
+          {{ q.question }}
+          <span class="faq-icon grid size-8 shrink-0 place-items-center rounded-full bg-canvas text-ink-soft ring-1 ring-line transition duration-300">
+            <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </span>
+        </summary>
+        <div class="faq-body"><div class="overflow-hidden"><p class="px-6 pb-6 text-[15px] leading-relaxed text-muted">{{ q.answer }}</p></div></div>
+      </details>
+      <!-- @endeach -->
+    </div>
+  </div>
+</section>

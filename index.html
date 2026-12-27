@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-NG" class="no-js">
+<head>
+  <!-- @include layout/head { "title": "{{ site.seo.title }}", "description": "{{ site.seo.description }}", "path": "" } -->
+  <script type="application/ld+json">{{{ schemaJson }}}</script>
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body>
+  <a href="#main" class="sr-only z-[60] rounded-full bg-brand-600 px-4 py-2 text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3">Skip to content</a>
+
+  <!-- @include layout/header -->
+
+  <main id="main">
+    <!-- @include sections/hero -->
+    <!-- @include sections/billers -->
+    <!-- @include sections/services -->
+    <!-- @include sections/funding -->
+    <!-- @include sections/how-it-works -->
+    <!-- @if site.show.pricing -->
+    <!-- @include sections/pricing -->
+    <!-- @endif -->
+    <!-- @include sections/features -->
+    <!-- @if site.show.testimonials -->
+    <!-- @include sections/testimonials -->
+    <!-- @endif -->
+    <!-- @include sections/faq -->
+    <!-- @include sections/cta -->
+    <!-- @include sections/contact -->
+  </main>
+
+  <!-- @include layout/footer -->
+
+  <script type="module" src="/src/ts/main.ts"></script>
+</body>
+</html>

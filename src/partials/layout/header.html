@@ -1,0 +1,49 @@
+<!-- Site header: floating glass nav + mobile drawer -->
+<header class="site-header fixed inset-x-0 top-0 z-50 pt-3 sm:pt-4" data-header>
+  <div class="container-x">
+    <nav class="nav-shell flex items-center justify-between gap-4 rounded-full px-3 py-2 ring-1 ring-transparent transition-all duration-300 sm:px-4" aria-label="Main">
+      <a href="{{ root }}" class="rounded-full px-1 py-1" aria-label="{{ site.name }} home">
+        <!-- @include ui/logo { "id": "mp-nav", "tone": "dark" } -->
+      </a>
+
+      <ul class="hidden items-center gap-0.5 lg:flex">
+        <li><a class="nav-link" href="{{ root }}#services" data-nav>Services</a></li>
+        <li><a class="nav-link" href="{{ root }}#funding" data-nav>Wallet</a></li>
+        <li><a class="nav-link" href="{{ root }}#how-it-works" data-nav>How it works</a></li>
+        <!-- @if site.show.pricing -->
+        <li><a class="nav-link" href="{{ root }}#pricing" data-nav>Pricing</a></li>
+        <!-- @endif -->
+        <li><a class="nav-link" href="{{ root }}#faq" data-nav>FAQ</a></li>
+        <li><a class="nav-link" href="{{ root }}#contact" data-nav>Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2">
+        <a href="{{ site.appUrl }}" class="btn hidden px-4 text-ink-soft hover:text-brand-700 sm:inline-flex">Log in</a>
+        <a href="{{ site.signupUrl }}" class="btn btn-primary hidden sm:inline-flex">
+          Get started <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button type="button" class="grid size-10 place-items-center rounded-full text-ink ring-1 ring-line transition hover:bg-brand-50 lg:hidden [&_svg]:size-5" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span data-icon-open>{{{ icons.menu }}}</span>
+          <span data-icon-close hidden>{{{ icons.close }}}</span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="mt-2 origin-top rounded-3xl bg-white/95 p-3 shadow-lift ring-1 ring-line backdrop-blur-xl lg:hidden" hidden data-menu>
+      <ul class="grid gap-0.5 font-display text-[15px] font-medium">
+        <li><a class="block rounded-2xl px-4 py-3 hover:bg-brand-50 hover:text-brand-700" href="{{ root }}#services">Services</a></li>
+        <li><a class="block rounded-2xl px-4 py-3 hover:bg-brand-50 hover:text-brand-700" href="{{ root }}#funding">Wallet funding</a></li>
+        <li><a class="block rounded-2xl px-4 py-3 hover:bg-brand-50 hover:text-brand-700" href="{{ root }}#how-it-works">How it works</a></li>
+        <!-- @if site.show.pricing -->
+        <li><a class="block rounded-2xl px-4 py-3 hover:bg-brand-50 hover:text-brand-700" href="{{ root }}#pricing">Pricing</a></li>
+        <!-- @endif -->
+        <li><a class="block rounded-2xl px-4 py-3 hover:bg-brand-50 hover:text-brand-700" href="{{ root }}#faq">FAQ</a></li>
+        <li><a class="block rounded-2xl px-4 py-3 hover:bg-brand-50 hover:text-brand-700" href="{{ root }}#contact">Contact</a></li>
+      </ul>
+      <div class="mt-2 grid grid-cols-2 gap-2 border-t border-line pt-3">
+        <a href="{{ site.appUrl }}" class="btn btn-light">Log in</a>
+        <a href="{{ site.signupUrl }}" class="btn btn-primary">Get started</a>
+      </div>
+    </div>
+  </div>
+</header>
