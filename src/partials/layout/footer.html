@@ -60,6 +60,9 @@
           <ul class="mt-4 space-y-3 text-sm">
             <li><a class="transition hover:text-white" href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
             <li><a class="transition hover:text-white" href="tel:{{ site.contact.phone }}">{{ site.contact.phone }}</a></li>
+            <!-- @if site.contact.phone2 -->
+            <li><a class="transition hover:text-white" href="tel:{{ site.contact.phone2 }}">{{ site.contact.phone2 }}</a></li>
+            <!-- @endif -->
             <li>{{ site.contact.address }}</li>
           </ul>
         </div>

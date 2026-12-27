@@ -14,10 +14,14 @@
           </a>
         </li>
         <li class="reveal" style="--d:2">
-          <a href="tel:{{ site.contact.phone }}" class="card flex items-center gap-3.5 p-4 transition hover:shadow-lift hover:ring-brand-200">
+          <div class="card flex items-center gap-3.5 p-4">
             <span class="icon-tile">{{{ icons.phone }}}</span>
-            <span><span class="block text-xs text-muted">Call us</span><span class="block font-display text-sm font-semibold">{{ site.contact.phone }}</span></span>
-          </a>
+            <span>
+              <span class="block text-xs text-muted">Call us</span>
+              <a href="tel:{{ site.contact.phone }}" class="block font-display text-sm font-semibold transition hover:text-brand-700">{{ site.contact.phone }}</a>
+              <!-- @if site.contact.phone2 --><a href="tel:{{ site.contact.phone2 }}" class="block font-display text-sm font-semibold transition hover:text-brand-700">{{ site.contact.phone2 }}</a><!-- @endif -->
+            </span>
+          </div>
         </li>
         <li class="reveal" style="--d:3">
           <a href="https://wa.me/{{ site.contact.whatsapp }}" target="_blank" rel="noopener" class="card flex items-center gap-3.5 p-4 transition hover:shadow-lift hover:ring-brand-200">
