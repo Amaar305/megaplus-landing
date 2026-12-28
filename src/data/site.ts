@@ -22,7 +22,7 @@ export const site = {
   rcNumber: '',
 
   contact: {
-    email: 'megaplus@gmail.com',
+    email: 'megaplus2026@gmail.com',
     phone: '+234 706 710 4718',
     /** Second line, shown next to the main number (leave empty to hide). */
     phone2: '+234 704 234 4023',
