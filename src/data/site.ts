@@ -12,7 +12,7 @@ export const site = {
   tagline: 'VTU & Data Services',
 
   /** Absolute production URL (no trailing slash). Used for canonical/OG tags and the sitemap. */
-  url: 'https://amaar305.github.io/megaplus-landing',
+  url: 'https://megaplus.com.ng',
 
   /** App store links used by the download section. Every "Download" / "Get started" button scrolls there. */
   androidUrl: '#',
